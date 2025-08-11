@@ -14,7 +14,7 @@ using namespace std;
 
 class Hero{//here Hero is class
 
-    int data;    //These are properties
+    int data;    //These are properties also these are called data members
     string name;
 
     void jump(){  // These are behavious
